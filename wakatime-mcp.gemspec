@@ -3,8 +3,9 @@
 Gem::Specification.new do |spec|
   spec.name = "wakatime-mcp"
   spec.version = "0.0.1"
-  spec.authors = ["masumi"]
-  spec.email = [""]
+  spec.authors = ["Masumi Kawasaki"]
+  spec.email = ["geeknees@gmail.com"]
+
 
   spec.summary = "WakaTime MCP server implementation in Ruby"
   spec.description = "A Model Context Protocol server that exposes WakaTime summary tools"
@@ -18,6 +19,6 @@ Gem::Specification.new do |spec|
   spec.require_paths = ["lib"]
 
   spec.add_dependency "base64", "~> 0.2"
-  
+
   spec.metadata["rubygems_mfa_required"] = "true"
 end

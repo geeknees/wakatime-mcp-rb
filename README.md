@@ -135,6 +135,21 @@ Claude Desktop などの MCP クライアント設定例:
 
 WakaTime API キーは [WakaTime Settings](https://wakatime.com/settings/account) から取得できます。
 
+## 🧪 テスト
+
+```bash
+# 全てのテストを実行
+bundle exec rake test
+
+# または
+bundle exec rake
+```
+
+テストには以下のgemが使用されています:
+- minitest - テストフレームワーク
+- minitest-reporters - カラフルなテスト出力
+- webmock - HTTPリクエストのモック
+
 ## 📚 参考
 
 - [WakaTime MCP (TypeScript版)](https://github.com/geeknees/wakatime-mcp)

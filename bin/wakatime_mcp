@@ -1,4 +1,4 @@
 #!/usr/bin/env ruby
 # frozen_string_literal: true
 
-require "wakatime_mcp"
+require_relative "../lib/wakatime_mcp/server"
