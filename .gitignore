@@ -4,6 +4,7 @@ vendor/bundle
 
 # RubyGems
 *.gem
+pkg/
 
 # Environment
 .env

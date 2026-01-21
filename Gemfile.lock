@@ -5,9 +5,16 @@ GIT
     mcp-rb (0.3.2)
       json_schemer
 
+PATH
+  remote: .
+  specs:
+    wakatime-mcp (0.0.1)
+      base64 (~> 0.2)
+
 GEM
   remote: https://rubygems.org/
   specs:
+    base64 (0.3.0)
     bigdecimal (4.0.1)
     hana (1.3.7)
     json_schemer (2.5.0)
@@ -24,14 +31,17 @@ PLATFORMS
 
 DEPENDENCIES
   mcp-rb!
+  wakatime-mcp!
 
 CHECKSUMS
+  base64 (0.3.0) sha256=27337aeabad6ffae05c265c450490628ef3ebd4b67be58257393227588f5a97b
   bigdecimal (4.0.1) sha256=8b07d3d065a9f921c80ceaea7c9d4ae596697295b584c296fe599dd0ad01c4a7
   hana (1.3.7) sha256=5425db42d651fea08859811c29d20446f16af196308162894db208cac5ce9b0d
   json_schemer (2.5.0) sha256=2f01fb4cce721a4e08dd068fc2030cffd0702a7f333f1ea2be6e8991f00ae396
   mcp-rb (0.3.2)
   regexp_parser (2.11.3) sha256=ca13f381a173b7a93450e53459075c9b76a10433caadcb2f1180f2c741fc55a4
   simpleidn (0.2.3) sha256=08ce96f03fa1605286be22651ba0fc9c0b2d6272c9b27a260bc88be05b0d2c29
+  wakatime-mcp (0.0.1)
 
 BUNDLED WITH
   4.0.3
