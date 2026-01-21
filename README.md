@@ -16,67 +16,28 @@ WakaTime MCP server の Ruby 実装です。WakaTime Summaries API をラップ�
 
 ### インストール
 
-#### 方法1: GitHubからインストール（推奨）
-
 ```bash
-# mcp-rbをインストール
-git clone https://github.com/funwarioisii/mcp-rb.git
-cd mcp-rb
-gem build mcp-rb.gemspec
-gem install ./mcp-rb-*.gem
-
-# wakatime-mcp-rbをインストール
-cd ..
-git clone https://github.com/yourusername/wakatime-mcp-rb.git
-cd wakatime-mcp-rb
-gem build wakatime-mcp.gemspec
-gem install ./wakatime-mcp-*.gem
-```
-
-#### 方法2: ローカル開発
-
-```bash
-bundle install
+gem install wakatime-mcp
 ```
 
 ### 実行
 
 ```bash
 export WAKATIME_API_KEY="YOUR_API_KEY"
-
-# gemをインストールした場合
 wakatime_mcp
-
-# ローカル開発の場合
-./bin/wakatime_mcp
 ```
+
+WakaTime API キーは [WakaTime Settings](https://wakatime.com/settings/account) から取得できます。
 
 ## 🤖 MCP 設定
 
 Claude Desktop などの MCP クライアント設定例:
-
-### gemをインストールした場合
 
 ```json
 {
   "mcpServers": {
     "wakatime": {
       "command": "wakatime_mcp",
-      "env": {
-        "WAKATIME_API_KEY": "YOUR_API_KEY"
-      }
-    }
-  }
-}
-```
-
-### ローカル開発の場合
-
-```json
-{
-  "mcpServers": {
-    "wakatime": {
-      "command": "/path/to/wakatime-mcp-rb/bin/wakatime_mcp",
       "env": {
         "WAKATIME_API_KEY": "YOUR_API_KEY"
       }
@@ -134,6 +95,23 @@ Claude Desktop などの MCP クライアント設定例:
 | `WAKATIME_API_KEY` | WakaTime API キー | ✅ |
 
 WakaTime API キーは [WakaTime Settings](https://wakatime.com/settings/account) から取得できます。
+
+## 🛠️ 開発
+
+### セットアップ
+
+```bash
+git clone https://github.com/yourusername/wakatime-mcp-rb.git
+cd wakatime-mcp-rb
+bundle install
+```
+
+### ローカルで実行
+
+```bash
+export WAKATIME_API_KEY="YOUR_API_KEY"
+./bin/wakatime_mcp
+```
 
 ## 🧪 テスト
 
